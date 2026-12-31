@@ -132,7 +132,7 @@ date: 2024-06-30
 | | mvn versions:display-dependency-updates | checks the dependency packages for which upgrade is available |
 | | mvn versions:use-latest-releases | update all dependency packages to latest version |
 
-## (Ollama)[https://docs.ollama.com/cli]
+## [Ollama](https://docs.ollama.com/cli)
 
 | Type | Command | Description |
 | - | - | - |
