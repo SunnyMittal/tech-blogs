@@ -113,9 +113,6 @@ date: 2024-06-30
 | aks | az aks stop \-\-name aksCluster20240809 \-\-resource-group rg-aks-test  | Stop AKS cluster to save cost        |
 |     | az aks show \-\-name aksCluster20240809 \-\-resource-group rg-aks-test  | Verify cluster is stopped or started |
 |     | az aks start \-\-name aksCluster20240809 \-\-resource-group rg-aks-test | Start AKS cluster                    |
-| aks | az aks stop \-\-name aksCluster20240809 \-\-resource-group rg-aks-test  | Stop AKS cluster to save cost        |
-|     | az aks show \-\-name aksCluster20240809 \-\-resource-group rg-aks-test  | Verify cluster is stopped or started |
-|     | az aks start \-\-name aksCluster20240809 \-\-resource-group rg-aks-test | Start AKS cluster                    |
 | | | |
 
 
@@ -132,16 +129,11 @@ date: 2024-06-30
 | file | New-Item .\Dockerfile | Create a file from powershell prompt. e.g. in VS code |
 | | | |
 | environment variable | $env:ACR_RGNAME='acr-01-RG'                                                                  | set an environment variable in active session |
-|                      | $env:ACR_NAME=$(az acr list --resource-group $env:ACR_RGNAME --query "[].name" --output tsv) | use existing environment variable to get info |
+|                      | \$env:ACR_NAME=$(az acr list --resource-group $env:ACR_RGNAME --query "[].name" --output tsv) | use existing environment variable to get info |
 | | | |
 | alias | Set-Alias -Name k -Value kubectl | Sets 'k' as an alias for 'kubectl' |
 | | | |
 | file | New-Item .\Dockerfile | Create a file from powershell prompt. e.g. in VS code |
-| | | |
-| environment variable | $env:ACR_RGNAME='acr-01-RG'                                                                  | set an environment variable in active session |
-|                      | $env:ACR_NAME=$(az acr list --resource-group $env:ACR_RGNAME --query "[].name" --output tsv) | use existing environment variable to get info |
-| | | |
-| alias | Set-Alias -Name k -Value kubectl | Sets 'k' as an alias for 'kubectl' |
 | | | |
 
 
@@ -151,21 +143,6 @@ date: 2024-06-30
 | - | - | - |
 | Netstat | netstat -p tcp -ano \| findstr :10001 | Command to find which process is listening on a localhost port 10001 |
 | | | |
-
-## Java/Maven
-
-| Type | Command | Description |
-| - | - | - |
-| | java -version | get java version installed on windows |
-| | mvn -version | get maven version installed on windows |
-| | mvn versions:display-dependency-updates | checks the dependency packages for which upgrade is available |
-| | mvn versions:use-latest-releases | update all dependency packages to latest version |
-
-## [Ollama](https://docs.ollama.com/cli)
-
-| Type | Command | Description |
-| - | - | - |
-| Ollama | ollama launch claude --model gemma4:e4b | launch ollama local model gemma4:e4b with claude tooling |
 
 ## Java/Maven
 
