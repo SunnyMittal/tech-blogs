@@ -126,3 +126,9 @@ date: 2024-06-30
 | | mvn -version | get maven version installed on windows |
 | | mvn versions:display-dependency-updates | checks the dependency packages for which upgrade is available |
 | | mvn versions:use-latest-releases | update all dependency packages to latest version |
+
+## (Ollama)[https://docs.ollama.com/cli]
+
+| Type | Command | Description |
+| - | - | - |
+| Ollama | ollama launch claude --model gemma4:e4b | launch ollama local model gemma4:e4b with claude tooling |
