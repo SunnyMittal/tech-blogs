@@ -70,22 +70,28 @@ date: 2024-06-30
 | | | |
 
 
-## Kubernetes (K8s)
+## Kubernetes(K8s)
+
 | Type | Command | Description |
 | - | - | - |
 | kubectl | kubectl apply -f deployment.yaml | Deploy a service to K8s cluster                                                        |
 |         | kubectl get services             | Get K8s service external IP                                                            |
 |         | kubectl port-forward service/myhelmapp 8888:80 --namespace dev | forward traffic from localhost:8888 to container port 80 |
 | | | |
+
 [Create powershell shortcut/alias for kubectl commands](https://manjit28.medium.com/powershell-define-shortcut-alias-for-common-kubernetes-commands-1c006d68cce2)
+
 [Create bash shortcut/alias for kubectl commands](https://dev.to/zenika/kubernetes-a-pragmatic-kubectl-aliases-collection-17oc)
 
+
 ## Bash prompt for Linux
+
 | Type | Command | Description |
 | - | - | - |
 | alias | alias k=kubectl | sets k as alias for kubectl command |
 
 ## Helm
+
 | Type | Command | Description |
 | - | - | - |
 | | helm template . | Generate and display output files after applying variable values to yaml files in current working directory |
